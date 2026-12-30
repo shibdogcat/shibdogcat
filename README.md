@@ -25,10 +25,10 @@ It is a **ground-zero project**. The code runs and the tools work, but it is a s
 
 Please be kind in issues. We're all learning here.
 
-> Design inspired by my shiba inu Hasha Go <3 thx bbb **/shibdog**
+> A tribute to my shiba inu Hashago **/shibdog**
 
 <div align="center">
 
-*Free and open source under the MIT license. Donations coming soon — star the repo to follow along.*
+*Free and open source under the MIT license. Donations are paused for now — star the repo to follow along.*
 
 </div>
