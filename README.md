@@ -29,6 +29,6 @@ Please be kind in issues. We're all learning here.
 
 <div align="center">
 
-*Free and open source under the MIT license. Donations are paused for now — star the repo to follow along.*
+*Free and open source under the MIT license. Star the repo to follow along.*
 
 </div>
