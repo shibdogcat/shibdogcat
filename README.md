@@ -6,7 +6,7 @@
 
 <a href="https://github.com/shibdogcat/HashaGO-AI-Manager---Anti-AI-Activity-CyberSecurity-System-Monitor"><img src="assets/btn-repo.svg" height="40" alt="Source code on GitHub"></a>
 <a href="https://shibdogcat.github.io/HashaGO-AI-Manager---Anti-AI-Activity-CyberSecurity-System-Monitor/"><img src="assets/btn-pages.svg" height="40" alt="Project website"></a>
-<a href="https://github.com/shibdogcat/HashaGO-AI-Manager---Anti-AI-Activity-CyberSecurity-System-Monitor/releases/tag/v3.2.2"><img src="assets/btn-release.svg" height="40" alt="Download v3.2.2 (preview)"></a>
+<a href="https://github.com/shibdogcat/HashaGO-AI-Manager---Anti-AI-Activity-CyberSecurity-System-Monitor/releases/tag/v3.2.3"><img src="assets/btn-release.svg" height="40" alt="Download v3.2.3 (preview)"></a>
 <a href="https://github.com/shibdogcat/HashaGO-AI-Manager---Anti-AI-Activity-CyberSecurity-System-Monitor/fork"><img src="assets/btn-fork.svg" height="40" alt="Fork it and build on it"></a>
 
 <br><br>
